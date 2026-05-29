@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G Dinesh & Associates — Best CA Firm in Gurugram | Tax, GST, Company Registration</title>
+<meta name="description" content="G Dinesh & Associates — Gurugram's most trusted CA firm. GST Registration, Company Incorporation, Virtual Office, Tax Planning, Audit, Loans & more. Serving Delhi NCR since 2010.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#B8952A;--gold-light:#E8D28A;--gold-pale:#FBF5E6;--gold-deep:#8C6E18;
+  --ink:#0E0C08;--ink-mid:#3A3528;--ink-soft:#6B6350;
+  --cream:#FAF8F3;--cream2:#F3EDD8;--white:#FFFFFF;
+  --border:rgba(184,149,42,0.2);--border-light:rgba(184,149,42,0.1);
+  --navy:#0A1628;--navy2:#0F1F38;
+  --green:#1A6B3C;--green-pale:#E8F5EE;
+  --red-pale:#FDF0F0;--red:#C0392B;
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.6}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;padding:0 4vw;display:flex;align-items:center;justify-content:space-between;background:rgba(250,248,243,0.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--border-light);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 2px 30px rgba(14,12,8,.08)}
+.nav-logo{display:flex;flex-direction:column;line-height:1.1;gap:2px}
+.nav-logo .firm{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--ink);letter-spacing:.02em}
+.nav-logo .sub{font-size:9.5px;font-weight:400;color:var(--gold);letter-spacing:.18em;text-transform:uppercase}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:13px;color:var(--ink-soft);text-decoration:none;letter-spacing:.03em;transition:color .2s;white-space:nowrap}
+.nav-links a:hover{color:var(--gold)}
+.nav-links .has-drop{position:relative}
+.nav-links .has-drop:hover .dropdown{display:block}
+.dropdown{display:none;position:absolute;top:100%;left:0;width:260px;background:var(--white);border:1px solid var(--border);border-radius:4px;box-shadow:0 12px 40px rgba(0,0,0,.1);padding:8px 0;z-index:300}
+.dropdown a{display:block;padding:9px 20px;font-size:13px;color:var(--ink-soft);border-left:2px solid transparent;transition:all .15s}
+.dropdown a:hover{background:var(--gold-pale);border-left-color:var(--gold);color:var(--ink)}
+.nav-cta{background:var(--gold)!important;color:var(--white)!important;padding:9px 22px;border-radius:2px;font-weight:500!important;transition:background .2s!important}
+.nav-cta:hover{background:var(--ink)!important}
+.mob-menu-btn{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:4px;padding:4px}
+.mob-menu-btn span{display:block;width:22px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s}
+.mob-nav{display:none;position:fixed;inset:68px 0 0;background:var(--cream);z-index:190;overflow-y:auto;padding:2rem 4vw}
+.mob-nav.open{display:block}
+.mob-nav a{display:block;padding:12px 0;font-size:16px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--border-light)}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:100px 4vw 60px;position:relative;overflow:hidden;gap:4rem}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#FAF8F3 0%,#F0E9D0 50%,#FAF8F3 100%);z-index:0}
+.hero-grid{position:absolute;inset:0;z-index:0;background-image:linear-gradient(rgba(184,149,42,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(184,149,42,.05) 1px,transparent 1px);background-size:64px 64px}
+.hero-circle{position:absolute;right:-200px;top:50%;transform:translateY(-50%);width:800px;height:800px;border-radius:50%;border:1px solid rgba(184,149,42,.12);z-index:0;pointer-events:none}
+.hero-circle::before{content:'';position:absolute;inset:80px;border-radius:50%;border:1px solid rgba(184,149,42,.08)}
+.hero-circle::after{content:'';position:absolute;inset:160px;border-radius:50%;background:radial-gradient(circle,rgba(184,149,42,.05) 0%,transparent 70%)}
+.hero-left{position:relative;z-index:1;animation:fadeUp .9s ease both}
+.hero-eyebrow{display:flex;align-items:center;gap:12px;font-size:10.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:1.4rem}
+.hero-eyebrow::before{content:'';width:36px;height:1px;background:var(--gold)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.8rem,4.5vw,5rem);font-weight:300;line-height:1.05;color:var(--ink);margin-bottom:1.4rem;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero-desc{font-size:15px;font-weight:300;line-height:1.85;color:var(--ink-soft);max-width:480px;margin-bottom:2rem}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:2.5rem}
+.btn-gold{background:var(--gold);color:var(--white);padding:14px 32px;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border:none;border-radius:2px;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s,transform .15s}
+.btn-gold:hover{background:var(--ink);transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--gold);color:var(--gold);padding:13px 32px;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border-radius:2px;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s,color .2s}
+.btn-ghost:hover{background:var(--gold);color:var(--white)}
+.hero-trust{display:flex;gap:24px;flex-wrap:wrap}
+.trust-pill{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-soft)}
+.trust-pill svg{width:15px;height:15px;stroke:var(--green);fill:none;stroke-width:2.5}
+.hero-right{position:relative;z-index:1;animation:fadeUp .9s .15s ease both}
+.hero-cards{display:flex;flex-direction:column;gap:14px}
+.hcard{background:var(--white);border:1px solid var(--border);border-radius:4px;padding:1.2rem 1.4rem;display:flex;align-items:flex-start;gap:14px;transition:border-color .2s,transform .2s}
+.hcard:hover{border-color:var(--gold);transform:translateX(4px)}
+.hcard-icon{width:40px;height:40px;background:var(--gold-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hcard-icon svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.hcard-title{font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px}
+.hcard-desc{font-size:12px;color:var(--ink-soft);line-height:1.5}
+.hcard-badge{background:var(--green-pale);color:var(--green);font-size:10px;font-weight:500;padding:2px 8px;border-radius:20px;white-space:nowrap;letter-spacing:.05em;margin-top:4px;display:inline-block}
+.hero-stat-bar{position:relative;z-index:1;grid-column:1/-1;display:flex;gap:3rem;padding-top:2rem;border-top:1px solid var(--border);animation:fadeUp 1s .3s ease both;flex-wrap:wrap}
+.sbar-num{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:500;color:var(--ink);line-height:1}
+.sbar-label{font-size:11px;color:var(--ink-soft);margin-top:3px;letter-spacing:.04em}
+
+/* ── MARQUEE ── */
+.marquee-wrap{background:var(--navy);padding:14px 0;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.05)}
+.marquee-track{display:flex;gap:0;white-space:nowrap;animation:marqueeScroll 30s linear infinite}
+.marquee-item{font-size:12px;color:rgba(255,255,255,.5);letter-spacing:.15em;text-transform:uppercase;padding:0 2.5rem;border-right:1px solid rgba(255,255,255,.12)}
+.marquee-item span{color:var(--gold-light)}
+@keyframes marqueeScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ── SECTION BASE ── */
+section{padding:90px 4vw}
+.sec-label{font-size:10px;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;display:flex;align-items:center;gap:10px}
+.sec-label::before{content:'';width:26px;height:1px;background:var(--gold)}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.2vw,3rem);font-weight:400;color:var(--ink);line-height:1.08;letter-spacing:-.01em}
+.sec-title em{font-style:italic;color:var(--gold)}
+
+/* ── WHY ── */
+.why-section{background:var(--white)}
+.why-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3.5rem}
+.why-intro-right{max-width:320px;font-size:14px;color:var(--ink-soft);line-height:1.8;text-align:right}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border-light)}
+.why-card{background:var(--white);padding:2rem 1.8rem;border-bottom:3px solid transparent;transition:border-color .3s,background .3s}
+.why-card:hover{background:var(--gold-pale);border-bottom-color:var(--gold)}
+.why-num{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:rgba(184,149,42,.15);line-height:1;margin-bottom:.8rem;transition:color .3s}
+.why-card:hover .why-num{color:rgba(184,149,42,.4)}
+.why-card-title{font-size:14px;font-weight:500;color:var(--ink);margin-bottom:.5rem}
+.why-card-text{font-size:12.5px;color:var(--ink-soft);line-height:1.75}
+
+/* ── SERVICES TABS ── */
+.services-section{background:var(--cream)}
+.srv-header{max-width:1200px;margin:0 auto 3rem;display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap}
+.srv-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:2.5rem;max-width:1200px;margin-left:auto;margin-right:auto}
+.srv-tab{padding:9px 20px;font-size:12px;font-weight:500;letter-spacing:.06em;border:1px solid var(--border);border-radius:20px;cursor:pointer;background:var(--white);color:var(--ink-soft);transition:all .2s;white-space:nowrap}
+.srv-tab:hover{border-color:var(--gold);color:var(--gold)}
+.srv-tab.active{background:var(--gold);border-color:var(--gold);color:var(--white)}
+.srv-panel{display:none;max-width:1200px;margin:0 auto}
+.srv-panel.active{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem}
+.srv-card{background:var(--white);border:1px solid var(--border-light);border-radius:4px;padding:2rem;transition:border-color .25s,box-shadow .25s,transform .2s;cursor:default}
+.srv-card:hover{border-color:var(--gold);box-shadow:0 8px 32px rgba(184,149,42,.08);transform:translateY(-2px)}
+.srv-card-head{display:flex;align-items:center;gap:14px;margin-bottom:1rem}
+.srv-card-icon{width:44px;height:44px;background:var(--gold-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.srv-card-icon svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.srv-card-name{font-size:15px;font-weight:500;color:var(--ink);line-height:1.3}
+.srv-card-tag{font-size:10px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-top:2px}
+.srv-card-desc{font-size:13px;color:var(--ink-soft);line-height:1.8;margin-bottom:1rem}
+.srv-card-list{list-style:none;display:flex;flex-direction:column;gap:5px}
+.srv-card-list li{font-size:12px;color:var(--ink-soft);display:flex;align-items:flex-start;gap:7px;line-height:1.5}
+.srv-card-list li::before{content:'✓';color:var(--gold);font-weight:500;flex-shrink:0;margin-top:1px}
+.srv-cta{margin-top:1.2rem;font-size:12px;font-weight:500;color:var(--gold);text-decoration:none;letter-spacing:.05em;display:inline-flex;align-items:center;gap:5px;transition:gap .2s}
+.srv-cta:hover{gap:10px}
+
+/* ── PROCESS ── */
+.process-section{background:var(--navy)}
+.process-section .sec-label{color:var(--gold-light)}
+.process-section .sec-label::before{background:var(--gold-light)}
+.process-section .sec-title{color:var(--white)}
+.process-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:3.5rem;position:relative;max-width:1100px;margin-left:auto;margin-right:auto}
+.process-steps::before{content:'';position:absolute;top:30px;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,rgba(184,149,42,.4),transparent);z-index:0}
+.pstep{text-align:center;padding:0 1rem;position:relative;z-index:1}
+.pstep-num{width:60px;height:60px;border:1px solid rgba(184,149,42,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;background:var(--navy);font-family:'Cormorant Garamond',serif;font-size:1.4rem;color:var(--gold);transition:background .3s,border-color .3s}
+.pstep:hover .pstep-num{background:rgba(184,149,42,.1);border-color:var(--gold)}
+.pstep-title{font-size:13px;font-weight:500;color:var(--white);margin-bottom:.4rem}
+.pstep-text{font-size:12px;color:rgba(255,255,255,.45);line-height:1.6}
+
+/* ── ABOUT ── */
+.about-section{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center;max-width:1200px;margin:0 auto}
+.about-body{font-size:14.5px;font-weight:300;line-height:1.95;color:var(--ink-soft);margin-bottom:1.2rem}
+.about-list{display:flex;flex-direction:column;gap:0;margin-top:1.8rem}
+.about-list-item{display:flex;align-items:flex-start;gap:14px;padding:1rem 0;border-bottom:1px solid var(--border-light)}
+.about-list-item:last-child{border-bottom:none}
+.about-list-icon{width:32px;height:32px;background:var(--gold-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.about-list-icon svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2}
+.about-list-text strong{font-size:13px;font-weight:500;color:var(--ink);display:block}
+.about-list-text span{font-size:12px;color:var(--ink-soft)}
+.about-dark-card{background:var(--navy);border-radius:4px;padding:44px;position:relative;overflow:hidden}
+.about-dark-card::before{content:'';position:absolute;top:-60px;right:-60px;width:240px;height:240px;border-radius:50%;border:1px solid rgba(184,149,42,.2)}
+.about-dark-card::after{content:'';position:absolute;bottom:-40px;left:-40px;width:160px;height:160px;border-radius:50%;border:1px solid rgba(184,149,42,.1)}
+.adc-award{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);margin-bottom:.8rem}
+.adc-title{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:400;color:var(--white);line-height:1.2;margin-bottom:1rem}
+.adc-body{font-size:13px;color:rgba(255,255,255,.55);line-height:1.8;margin-bottom:1.8rem}
+.adc-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.08)}
+.adc-stat{background:var(--navy);padding:1.2rem;text-align:center}
+.adc-stat-num{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:500;color:var(--gold-light)}
+.adc-stat-label{font-size:11px;color:rgba(255,255,255,.4);margin-top:2px}
+.adc-location{margin-top:1.5rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:rgba(255,255,255,.4);display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.adc-location svg{flex-shrink:0;margin-top:1px;stroke:rgba(255,255,255,.3);fill:none;stroke-width:1.5;width:14px;height:14px}
+
+/* ── COMPETITORS EDGE ── */
+.edge-section{background:var(--cream2)}
+.edge-table{max-width:900px;margin:3rem auto 0;border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.edge-row{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;background:var(--white)}
+.edge-row:nth-child(even){background:var(--cream)}
+.edge-row.header{background:var(--navy);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.edge-row.header .ecol:first-child{color:var(--gold-light)}
+.ecol{padding:14px 18px;font-size:13px;color:var(--ink-soft);display:flex;align-items:center;gap:8px;border-right:1px solid var(--border-light)}
+.ecol:last-child{border-right:none}
+.ecol.feature{font-weight:400;color:var(--ink)}
+.ecol .tick{color:var(--green);font-size:16px}
+.ecol .cross{color:var(--red);font-size:16px}
+.ecol.us{background:rgba(184,149,42,.06);font-weight:500;color:var(--ink)}
+.ecol.us .tick{color:var(--gold-deep);font-size:18px;font-weight:700}
+
+/* ── TESTIMONIALS ── */
+.testimonials-section{background:var(--white)}
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem;max-width:1200px;margin-left:auto;margin-right:auto}
+.test-header{max-width:1200px;margin:0 auto 0}
+.tcard{background:var(--gold-pale);border:1px solid var(--border);border-radius:4px;padding:2.2rem;position:relative;transition:transform .2s}
+.tcard:hover{transform:translateY(-3px)}
+.tcard-stars{color:var(--gold);font-size:13px;letter-spacing:3px;margin-bottom:1rem}
+.tcard-text{font-size:13.5px;color:var(--ink-soft);line-height:1.85;margin-bottom:1.5rem;font-style:italic}
+.tcard-author{display:flex;align-items:center;gap:12px}
+.tcard-avatar{width:38px;height:38px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:15px;font-weight:600;color:var(--white)}
+.tcard-name{font-size:14px;font-weight:500;color:var(--ink)}
+.tcard-role{font-size:11px;color:var(--ink-soft)}
+
+/* ── FAQ ── */
+.faq-section{background:var(--cream)}
+.faq-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:80px;max-width:1200px;margin:0 auto;align-items:start}
+.faq-list{margin-top:2rem}
+.faq-item{border-bottom:1px solid var(--border-light)}
+.faq-q{padding:1.2rem 0;font-size:14px;font-weight:500;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;user-select:none}
+.faq-q svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.5;flex-shrink:0;margin-top:3px;transition:transform .3s}
+.faq-item.open .faq-q svg{transform:rotate(45deg)}
+.faq-a{font-size:13px;color:var(--ink-soft);line-height:1.85;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:500px;padding-bottom:1.2rem}
+
+/* ── CONTACT ── */
+.contact-section{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;max-width:1200px;margin:0 auto}
+.cinfo-body{font-size:14px;color:var(--ink-soft);line-height:1.85;margin-bottom:2rem}
+.cdetails{display:flex;flex-direction:column;gap:1.2rem}
+.cdetail{display:flex;align-items:flex-start;gap:15px}
+.cdetail-icon{width:38px;height:38px;background:var(--gold-pale);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.cdetail-icon svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.cdetail strong{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:2px}
+.cdetail a,.cdetail span{font-size:14px;color:var(--ink);text-decoration:none}
+.cdetail a:hover{color:var(--gold)}
+.cform{background:var(--cream);padding:2.8rem;border-radius:4px;border:1px solid var(--border)}
+.cform-title{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:400;color:var(--ink);margin-bottom:1.5rem}
+.fgrp{margin-bottom:1.1rem}
+.fgrp label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);display:block;margin-bottom:.45rem}
+.fgrp input,.fgrp textarea,.fgrp select{width:100%;padding:11px 15px;border:1px solid var(--border);background:var(--white);border-radius:2px;font-family:'DM Sans',sans-serif;font-size:14px;color:var(--ink);outline:none;transition:border-color .2s;appearance:none}
+.fgrp input:focus,.fgrp textarea:focus,.fgrp select:focus{border-color:var(--gold)}
+.fgrp textarea{resize:vertical;min-height:90px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fsub{width:100%;padding:15px;background:var(--gold);color:var(--white);border:none;border-radius:2px;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;margin-top:.5rem;transition:background .2s}
+.fsub:hover{background:var(--ink)}
+
+/* ── FOOTER ── */
+footer{background:var(--ink);color:rgba(255,255,255,.45);padding:64px 4vw 28px}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.fbrand .firm{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:500;color:var(--white);display:block;margin-bottom:.4rem}
+.fbrand .sub{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.fbrand p{font-size:12.5px;line-height:1.75;max-width:240px;margin-top:.9rem;color:rgba(255,255,255,.4)}
+.fcol h4{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--white);margin-bottom:1.1rem}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.fcol a{font-size:12.5px;color:rgba(255,255,255,.4);text-decoration:none;transition:color .2s}
+.fcol a:hover{color:var(--gold-light)}
+.footer-bottom{padding-top:1.8rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem}
+.footer-bottom p{font-size:12px}
+.footer-bottom span{font-size:12px;color:var(--gold-light)}
+.footer-badges{display:flex;gap:12px;margin-top:1.2rem;flex-wrap:wrap}
+.fbadge{background:rgba(255,255,255,.05);border:1px solid rgba(184,149,42,.2);border-radius:20px;padding:5px 14px;font-size:10.5px;color:rgba(255,255,255,.5);letter-spacing:.06em}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1050px){
+  .hero{grid-template-columns:1fr;gap:2rem;padding-top:90px}
+  .hero-right{display:none}
+  .hero-stat-bar{grid-column:1;margin-top:0}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .process-steps{grid-template-columns:repeat(3,1fr);gap:2rem}
+  .process-steps::before{display:none}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:2rem}
+  .edge-row{grid-template-columns:2fr 1fr 1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .mob-menu-btn{display:flex}
+  .test-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .faq-wrap{grid-template-columns:1fr;gap:2rem}
+  .process-steps{grid-template-columns:1fr 1fr}
+  .edge-row{grid-template-columns:1.5fr 1fr 1fr;font-size:12px}
+  .edge-row .ecol:nth-child(4){display:none}
+  .frow{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr;gap:1.8rem}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .srv-panel.active{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2.4rem}
+  .hero-stat-bar{gap:1.5rem}
+  .process-steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-logo">
+    <span class="firm">G Dinesh & Associates</span>
+    <span class="sub">Chartered Accountants · Gurugram</span>
+  </div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <div class="has-drop">
+      <a href="#services" style="cursor:pointer">Services ▾</a>
+      <div class="dropdown">
+        <a href="#services">GST Registration & Filing</a>
+        <a href="#services">Company Registration</a>
+        <a href="#services">Virtual Office</a>
+        <a href="#services">Income Tax & Planning</a>
+        <a href="#services">Tax Audit</a>
+        <a href="#services">Accounting & Bookkeeping</a>
+        <a href="#services">Business Loans & Funding</a>
+        <a href="#services">Trademark & IP</a>
+        <a href="#services">SME IPO & Equity</a>
+        <a href="#services">FSSAI & Licenses</a>
+      </div>
+    </div>
+    <a href="#why">Why Us</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="nav-cta">Free Consultation</a>
+  </div>
+  <button class="mob-menu-btn" id="mobBtn" onclick="toggleMob()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mob-nav" id="mobNav">
+  <a href="#about" onclick="toggleMob()">About Us</a>
+  <a href="#services" onclick="toggleMob()">Services</a>
+  <a href="#why" onclick="toggleMob()">Why Us</a>
+  <a href="#faq" onclick="toggleMob()">FAQ</a>
+  <a href="#contact" onclick="toggleMob()" style="color:var(--gold);font-weight:500">Free Consultation →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-circle"></div>
+
+  <div class="hero-left">
+    <div class="hero-eyebrow">Best CA Firm · Gurugram · Since 2010</div>
+    <h1>Your Finances,<br><em>Expertly Managed.</em><br>Your Business, Accelerated.</h1>
+    <p class="hero-desc">From GST registration and company incorporation to tax planning, business loans, and IPO advisory — G Dinesh & Associates is your one-stop compliance and financial partner across Delhi NCR.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-gold">Get Free Consultation</a>
+      <a href="#services" class="btn-ghost">View All Services</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>500+ Happy Clients</div>
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>24hr GST Registration</div>
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Zero Hidden Fees</div>
+      <div class="trust-pill"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Award Winning Firm</div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-cards">
+      <div class="hcard">
+        <div class="hcard-icon"><svg viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414A1 1 0 0119 9.414V19a2 2 0 01-2 2z"/></svg></div>
+        <div>
+          <div class="hcard-title">GST Registration & Compliance</div>
+          <div class="hcard-desc">New GST number in 24–48 hrs. Monthly/quarterly returns, notices, and ITC reconciliation handled.</div>
+          <div class="hcard-badge">₹999 onwards · Fast Track</div>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+        <div>
+          <div class="hcard-title">Company / LLP Registration</div>
+          <div class="hcard-desc">Private Limited, OPC, LLP, Section-8 — complete MCA filing, DSC, DIN, and incorporation in 7–10 days.</div>
+          <div class="hcard-badge">100% Online · Govt. Fee Included</div>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div>
+          <div class="hcard-title">Virtual Office — Gurugram</div>
+          <div class="hcard-desc">GST & ROC-ready premium business address at Sector 49. NOC + rent agreement included. No security deposit.</div>
+          <div class="hcard-badge">₹999/month · Instant Activation</div>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <div>
+          <div class="hcard-title">Income Tax Filing & Planning</div>
+          <div class="hcard-desc">ITR for individuals, businesses & NRIs. Strategic tax minimisation with full compliance. 0 penalties, guaranteed.</div>
+          <div class="hcard-badge">All ITR Forms · CA Verified</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stat-bar">
+    <div><div class="sbar-num">15+</div><div class="sbar-label">Years Experience</div></div>
+    <div><div class="sbar-num">500+</div><div class="sbar-label">Clients Served</div></div>
+    <div><div class="sbar-num">25+</div><div class="sbar-label">Services Offered</div></div>
+    <div><div class="sbar-num">₹50Cr+</div><div class="sbar-label">Loans Facilitated</div></div>
+    <div><div class="sbar-num">#1</div><div class="sbar-label">CA Firm · Gurugram</div></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <div class="marquee-item">GST Registration <span>★</span></div>
+    <div class="marquee-item">Company Incorporation <span>★</span></div>
+    <div class="marquee-item">Income Tax Filing <span>★</span></div>
+    <div class="marquee-item">Virtual Office <span>★</span></div>
+    <div class="marquee-item">Tax Audit <span>★</span></div>
+    <div class="marquee-item">Trademark Registration <span>★</span></div>
+    <div class="marquee-item">Business Loans <span>★</span></div>
+    <div class="marquee-item">SME IPO <span>★</span></div>
+    <div class="marquee-item">FSSAI License <span>★</span></div>
+    <div class="marquee-item">Angel Investment <span>★</span></div>
+    <div class="marquee-item">ROC Compliance <span>★</span></div>
+    <div class="marquee-item">GST Registration <span>★</span></div>
+    <div class="marquee-item">Company Incorporation <span>★</span></div>
+    <div class="marquee-item">Income Tax Filing <span>★</span></div>
+    <div class="marquee-item">Virtual Office <span>★</span></div>
+    <div class="marquee-item">Tax Audit <span>★</span></div>
+    <div class="marquee-item">Trademark Registration <span>★</span></div>
+    <div class="marquee-item">Business Loans <span>★</span></div>
+    <div class="marquee-item">SME IPO <span>★</span></div>
+    <div class="marquee-item">FSSAI License <span>★</span></div>
+    <div class="marquee-item">Angel Investment <span>★</span></div>
+    <div class="marquee-item">ROC Compliance <span>★</span></div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="why-section" id="why">
+  <div class="why-intro reveal">
+    <div>
+      <div class="sec-label">Why G Dinesh & Associates</div>
+      <h2 class="sec-title">What Sets Us Apart<br>from Every <em>Other CA Firm</em></h2>
+    </div>
+    <p class="why-intro-right">Unlike large portals that assign junior staff or automated systems, every G Dinesh & Associates client gets a qualified CA handling their work — personally.</p>
+  </div>
+  <div class="why-grid reveal">
+    <div class="why-card">
+      <div class="why-num">01</div>
+      <div class="why-card-title">Personal CA, Not a Portal</div>
+      <div class="why-card-text">You get a dedicated qualified CA — not a ticket number. We build long-term relationships, not one-time transactions.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">02</div>
+      <div class="why-card-title">One Stop for 25+ Services</div>
+      <div class="why-card-text">GST, company reg, trademark, loans, audit, IPO — handled under one roof so nothing falls through the cracks between advisors.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">03</div>
+      <div class="why-card-title">Zero Penalty Guarantee</div>
+      <div class="why-card-text">We track every deadline proactively. If a penalty occurs due to our oversight, we cover it — no questions asked.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">04</div>
+      <div class="why-card-title">Transparent, Fixed Pricing</div>
+      <div class="why-card-text">No surprise invoices. Our fees are quoted upfront and locked in. What we quote is what you pay — always.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">05</div>
+      <div class="why-card-title">24-Hour Response SLA</div>
+      <div class="why-card-text">Every query answered within 24 hours on business days. Urgent compliance matters? We prioritise same-day resolution.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">06</div>
+      <div class="why-card-title">Award-Winning Expertise</div>
+      <div class="why-card-text">Recognized as the Best CA Firm in Gurugram. Over 500 satisfied clients across startup, SME, and enterprise segments.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">07</div>
+      <div class="why-card-title">Digital & Remote-First</div>
+      <div class="why-card-text">WhatsApp, email, cloud dashboards, video calls — serve you from anywhere in India or abroad with complete digital workflows.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-num">08</div>
+      <div class="why-card-title">Startup to IPO Journey</div>
+      <div class="why-card-text">We've helped businesses at every stage — from Day 0 incorporation to angel rounds to SME IPO on NSE Emerge or BSE SME.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services-section" id="services">
+  <div class="srv-header reveal">
+    <div>
+      <div class="sec-label">Complete Service Suite</div>
+      <h2 class="sec-title">25+ Services to Power<br>Every <em>Business Need</em></h2>
+    </div>
+    <p style="font-size:14px;color:var(--ink-soft);max-width:320px;line-height:1.8;text-align:right">From your first GST registration to scaling via an IPO — we're with you at every financial milestone.</p>
+  </div>
+
+  <div class="srv-tabs reveal">
+    <button class="srv-tab active" onclick="switchTab('registration')">Business Registration</button>
+    <button class="srv-tab" onclick="switchTab('tax')">Tax & Compliance</button>
+    <button class="srv-tab" onclick="switchTab('audit')">Audit & Accounting</button>
+    <button class="srv-tab" onclick="switchTab('finance')">Loans & Finance</button>
+    <button class="srv-tab" onclick="switchTab('growth')">Growth & Investment</button>
+    <button class="srv-tab" onclick="switchTab('licenses')">Licenses & IP</button>
+  </div>
+
+  <!-- TAB: REGISTRATION -->
+  <div class="srv-panel active" id="tab-registration">
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414A1 1 0 0119 9.414V19a2 2 0 01-2 2z"/></svg></div>
+        <div><div class="srv-card-name">GST Registration</div><div class="srv-card-tag">24–48 hrs · Online</div></div>
+      </div>
+      <p class="srv-card-desc">Get your GSTIN in as little as 24 hours. We handle everything — from document collection to ARN generation and final certificate. We also advise on whether GST registration is mandatory for your business, which composition scheme suits you, and how to structure your HSN/SAC codes correctly to avoid future notices.</p>
+      <ul class="srv-card-list">
+        <li>New GSTIN for businesses & professionals</li>
+        <li>Voluntary, mandatory & composition registration</li>
+        <li>Multi-state GST registration (APOB)</li>
+        <li>E-commerce sellers on Amazon, Flipkart, Meesho</li>
+        <li>GST Modification & Cancellation</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg></div>
+        <div><div class="srv-card-name">Private Limited Company Registration</div><div class="srv-card-tag">7–10 days · MCA Certified</div></div>
+      </div>
+      <p class="srv-card-desc">India's most preferred business structure — limited liability, ability to raise equity, and credibility with banks and investors. We handle the complete incorporation process: name reservation, DSC, DIN, SPICe+ filing, MOA, AOA, and your Certificate of Incorporation — with zero follow-up needed from your side.</p>
+      <ul class="srv-card-list">
+        <li>Name availability search & reservation (RUN)</li>
+        <li>DSC & DIN for 2 directors</li>
+        <li>SPICe+ filing, MOA & AOA drafting</li>
+        <li>PAN, TAN, EPFO, ESIC, Professional Tax auto-applied</li>
+        <li>Post-incorporation starter kit included</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.74"/></svg></div>
+        <div><div class="srv-card-name">LLP Registration</div><div class="srv-card-tag">7–10 days · Flexible Structure</div></div>
+      </div>
+      <p class="srv-card-desc">Limited Liability Partnerships offer the best of both worlds — limited liability like a company, with the operational flexibility of a partnership. Ideal for professionals, service firms, and small businesses. Lower compliance burden and no mandatory audit until turnover exceeds ₹40 lakh.</p>
+      <ul class="srv-card-list">
+        <li>DPIN, DSC & name reservation</li>
+        <li>LLP Agreement drafting (customised)</li>
+        <li>FiLLiP form filing & Certificate of Incorporation</li>
+        <li>PAN & TAN registration included</li>
+        <li>Annual ROC filing advisory</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div><div class="srv-card-name">Virtual Office — Gurugram</div><div class="srv-card-tag">Instant Activation · ₹999/mo</div></div>
+      </div>
+      <p class="srv-card-desc">A premium business address at Spaze IT Park, Sector 49, Gurugram — one of Haryana's most prestigious commercial zones. Fully compliant for GST registration, ROC filings, and bank account opening. Ideal for remote businesses, freelancers, e-commerce sellers, startups, and out-of-city businesses expanding to Gurugram.</p>
+      <ul class="srv-card-list">
+        <li>GST & ROC-ready address documents</li>
+        <li>NOC, rent agreement & utility bill provided</li>
+        <li>Mail handling & courier reception</li>
+        <li>On-demand meeting room access</li>
+        <li>Bank account opening support</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div><div class="srv-card-name">One Person Company (OPC)</div><div class="srv-card-tag">For Solo Entrepreneurs</div></div>
+      </div>
+      <p class="srv-card-desc">Run a company with complete limited liability protection — all by yourself. OPC gives solo founders corporate credibility, easier bank lending, and the ability to convert to Pvt. Ltd. as you scale. We handle the full registration and advise on whether OPC or sole proprietorship makes more sense for your business model.</p>
+      <ul class="srv-card-list">
+        <li>Single-member company with nominee director</li>
+        <li>Limited liability protection for founder</li>
+        <li>All MCA filings and certifications</li>
+        <li>GST & PAN included</li>
+        <li>Conversion to Pvt. Ltd. when ready</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <div><div class="srv-card-name">Sole Proprietorship & Partnership</div><div class="srv-card-tag">Simplest Business Structure</div></div>
+      </div>
+      <p class="srv-card-desc">For small traders, retailers, and freelancers. We assist with GST registration, current account opening support, Udyam (MSME) registration, and all necessary licenses — giving your proprietorship a professional, compliant foundation at minimal cost.</p>
+      <ul class="srv-card-list">
+        <li>GST registration in proprietor's name</li>
+        <li>Udyam / MSME registration</li>
+        <li>Shop & establishment license advisory</li>
+        <li>Partnership deed drafting</li>
+        <li>Current account documentation support</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+  </div><!-- /tab-registration -->
+
+  <!-- TAB: TAX -->
+  <div class="srv-panel" id="tab-tax">
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+        <div><div class="srv-card-name">Income Tax Filing (ITR)</div><div class="srv-card-tag">All ITR Forms · Individuals & Business</div></div>
+      </div>
+      <p class="srv-card-desc">Whether you're a salaried employee, self-employed professional, business owner, or NRI — we file the correct ITR form with all eligible deductions maximised. No missed exemptions, no notices, no penalties. CA-verified filing with audit trail documentation.</p>
+      <ul class="srv-card-list">
+        <li>ITR-1 to ITR-7 for all categories</li>
+        <li>Capital gains (property, MF, shares, crypto)</li>
+        <li>NRI & foreign income tax compliance</li>
+        <li>Advance tax computation & challan</li>
+        <li>Notice handling & response drafting</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414A1 1 0 0119 9.414V19a2 2 0 01-2 2z"/></svg></div>
+        <div><div class="srv-card-name">GST Return Filing</div><div class="srv-card-tag">Monthly · Quarterly · Annual</div></div>
+      </div>
+      <p class="srv-card-desc">Stay 100% GST-compliant without lifting a finger. We handle GSTR-1, GSTR-3B, GSTR-9, GSTR-9C, ITC reconciliation, e-invoicing, e-way bill setup, and GST annual returns — ensuring your input tax credit is fully utilised and your ledger is always clean.</p>
+      <ul class="srv-card-list">
+        <li>GSTR-1, 3B, 9, 9C — all forms</li>
+        <li>ITC reconciliation (2A/2B matching)</li>
+        <li>E-invoicing setup & IRN generation</li>
+        <li>GST audit & scrutiny support</li>
+        <li>GST notice & demand reply</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+        <div><div class="srv-card-name">TDS / TCS Compliance</div><div class="srv-card-tag">Quarterly Returns · 26AS Matching</div></div>
+      </div>
+      <p class="srv-card-desc">TDS non-compliance is one of the most common and costly mistakes businesses make. We ensure correct deduction rates, timely deposits, 24Q/26Q/27Q filing, and Form 16 / 16A issuance — eliminating disallowance risk and interest penalties entirely.</p>
+      <ul class="srv-card-list">
+        <li>TAN registration & management</li>
+        <li>Monthly TDS calculation & challan</li>
+        <li>Quarterly TDS return (24Q, 26Q, 27Q, 27EQ)</li>
+        <li>Form 16 / 16A generation for employees</li>
+        <li>TDS demand correction & rectification</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div><div class="srv-card-name">Tax Planning & Optimisation</div><div class="srv-card-tag">Year-Round Strategy</div></div>
+      </div>
+      <p class="srv-card-desc">Reactive tax filing is the past. Proactive tax planning is the future. We work with you throughout the year — structuring salary, investments, business expenses, and entity form — to legally minimise your total tax outgo and free up capital for growth.</p>
+      <ul class="srv-card-list">
+        <li>80C, 80D, 80G, HRA, LTA planning</li>
+        <li>HUF formation for family tax saving</li>
+        <li>Capital gains indexation & tax harvesting</li>
+        <li>ESOP taxation planning</li>
+        <li>Old vs new regime optimisation</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div><div class="srv-card-name">ROC / MCA Compliance</div><div class="srv-card-tag">Annual Filings · Penalty Prevention</div></div>
+      </div>
+      <p class="srv-card-desc">Directors and companies face heavy penalties for missed ROC filings — yet most are unaware of all deadlines. We manage your complete annual compliance calendar: board meetings, resolutions, DIR-3 KYC, AOC-4, MGT-7, and more — automatically, every year.</p>
+      <ul class="srv-card-list">
+        <li>Annual return (MGT-7 / MGT-7A)</li>
+        <li>Financial statement filing (AOC-4)</li>
+        <li>DIR-3 KYC for all directors</li>
+        <li>Board meeting minutes & resolutions</li>
+        <li>Strike-off & closure filings</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+        <div><div class="srv-card-name">Payroll & PF / ESI Compliance</div><div class="srv-card-tag">End-to-End Employee Compliance</div></div>
+      </div>
+      <p class="srv-card-desc">Managing payroll in-house is time-consuming and error-prone. We process monthly payroll, maintain statutory registers, file PF/ESI returns, handle PT, and issue salary slips — so your HR team focuses on people, not paperwork.</p>
+      <ul class="srv-card-list">
+        <li>Monthly payroll processing</li>
+        <li>EPF & ESI registration and returns</li>
+        <li>Professional tax (PT) compliance</li>
+        <li>Form 16 generation for all employees</li>
+        <li>Full & final settlement calculations</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+  </div><!-- /tab-tax -->
+
+  <!-- TAB: AUDIT -->
+  <div class="srv-panel" id="tab-audit">
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+        <div><div class="srv-card-name">Tax Audit (Sec. 44AB)</div><div class="srv-card-tag">Mandatory for Turnover > ₹1Cr</div></div>
+      </div>
+      <p class="srv-card-desc">Tax audit under Section 44AB is mandatory for businesses with turnover above ₹1 crore and professionals above ₹50 lakh. Our audit team ensures accurate Form 3CA/3CB/3CD filing, with thorough analysis of disallowable expenses, depreciation, and compliance points — protecting you from scrutiny.</p>
+      <ul class="srv-card-list">
+        <li>Form 3CA, 3CB & 3CD preparation</li>
+        <li>Disallowance & depreciation analysis</li>
+        <li>Cash transaction limit compliance</li>
+        <li>Presumptive taxation (44AD, 44ADA) guidance</li>
+        <li>Tax audit report filing on income tax portal</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div><div class="srv-card-name">Statutory Audit</div><div class="srv-card-tag">Companies Act 2013 Compliant</div></div>
+      </div>
+      <p class="srv-card-desc">Mandatory for all companies under the Companies Act, a statutory audit provides independent assurance on your financial statements. Our team brings deep sector expertise — manufacturing, services, retail, healthcare, education — to deliver accurate, insight-rich audit reports that shareholders and banks trust.</p>
+      <ul class="srv-card-list">
+        <li>Financial statement audit per Ind AS / AS</li>
+        <li>Auditor's report (CARO 2020 compliant)</li>
+        <li>Internal control assessment</li>
+        <li>Management letter with improvement areas</li>
+        <li>E-form AOC-4 filing after audit</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+        <div><div class="srv-card-name">Bookkeeping & Accounting</div><div class="srv-card-tag">Monthly · Cloud-Based</div></div>
+      </div>
+      <p class="srv-card-desc">Accurate books aren't just a compliance requirement — they're the foundation of every smart business decision. We maintain your accounts on Tally, Zoho Books, or QuickBooks, and deliver monthly MIS reports, P&L statements, and balance sheets so you always know where your business stands.</p>
+      <ul class="srv-card-list">
+        <li>Tally / Zoho Books / QuickBooks maintained</li>
+        <li>Monthly bank reconciliation</li>
+        <li>Accounts payable & receivable management</li>
+        <li>Monthly P&L, Balance Sheet & MIS</li>
+        <li>Year-end accounts finalisation</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+        <div><div class="srv-card-name">Internal Audit & Risk Advisory</div><div class="srv-card-tag">For Growing Businesses</div></div>
+      </div>
+      <p class="srv-card-desc">As businesses grow, internal controls become critical. We design and execute internal audit programs that identify process gaps, financial risks, and compliance exposures — and provide actionable improvement recommendations to management and the audit committee.</p>
+      <ul class="srv-card-list">
+        <li>Risk-based internal audit plan</li>
+        <li>Process & control gap analysis</li>
+        <li>Inventory & stock audit</li>
+        <li>Revenue assurance & leakage detection</li>
+        <li>Quarterly audit committee reports</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 002 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg></div>
+        <div><div class="srv-card-name">Virtual CFO Services</div><div class="srv-card-tag">Strategic Finance for SMEs</div></div>
+      </div>
+      <p class="srv-card-desc">Not ready for a full-time CFO but need CFO-level financial strategy? Our Virtual CFO service gives you a senior CA as your strategic finance partner — for a fraction of the cost. Ideal for funded startups, scaling SMEs, and businesses preparing for fundraising or exit.</p>
+      <ul class="srv-card-list">
+        <li>Monthly management accounts & dashboards</li>
+        <li>Cash flow forecasting & working capital planning</li>
+        <li>Investor-ready financial models</li>
+        <li>Board & investor presentation support</li>
+        <li>Cost optimisation & margin analysis</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+  </div><!-- /tab-audit -->
+
+  <!-- TAB: FINANCE -->
+  <div class="srv-panel" id="tab-finance">
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
+        <div><div class="srv-card-name">Home Loan Advisory</div><div class="srv-card-tag">Best Rate · Fast Approval</div></div>
+      </div>
+      <p class="srv-card-desc">We work with 15+ leading banks and NBFCs to get you the best home loan rate — and handle the entire documentation and processing. Whether you're a salaried professional or self-employed, we structure your loan application to maximise eligibility and minimise rate.</p>
+      <ul class="srv-card-list">
+        <li>Balance transfer to lower interest rate</li>
+        <li>ITR-based loans for self-employed</li>
+        <li>Subsidy under PMAY scheme</li>
+        <li>Top-up loan advisory</li>
+        <li>Documentation & processing support</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+        <div><div class="srv-card-name">OD / CC — Working Capital</div><div class="srv-card-tag">SME Loans · Cash Flow Management</div></div>
+      </div>
+      <p class="srv-card-desc">Overdraft (OD) and Cash Credit (CC) facilities give your business the liquidity headroom it needs to operate and grow without disruption. We prepare your credit proposal, financial analysis, and bank liaison — getting you sanctioned limits at the best rates with the right bank for your industry.</p>
+      <ul class="srv-card-list">
+        <li>CC limit against stock & debtors</li>
+        <li>OD limit against property or FD</li>
+        <li>CMA data preparation for bank submission</li>
+        <li>Renewal documentation annually</li>
+        <li>Limit enhancement advisory</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div><div class="srv-card-name">Loan Against Property (LAP)</div><div class="srv-card-tag">Unlock Hidden Business Capital</div></div>
+      </div>
+      <p class="srv-card-desc">Your commercial or residential property can be your most powerful business finance tool. LAP gives you substantial funding at rates 3–5% below unsecured loans. We handle the entire process — valuation, legal due diligence, bank selection, and loan disbursement — in record time.</p>
+      <ul class="srv-card-list">
+        <li>Residential & commercial property collateral</li>
+        <li>Loan amount up to 70% of property value</li>
+        <li>Business purpose & personal use both covered</li>
+        <li>Overdraft against property option</li>
+        <li>Balance transfer of existing LAP</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div><div class="srv-card-name">Project Funding & Term Loans</div><div class="srv-card-tag">₹50L to ₹50Cr+</div></div>
+      </div>
+      <p class="srv-card-desc">Whether you're setting up a manufacturing unit, expanding a hotel, or building a real estate project — project funding requires a detailed DPR and strong bank relationships. We prepare your Detailed Project Report, financial projections, CMA data, and lead the entire bank/NBFC sanction process.</p>
+      <ul class="srv-card-list">
+        <li>Detailed Project Report (DPR) preparation</li>
+        <li>Financial projections & sensitivity analysis</li>
+        <li>Bank/NBFC shortlisting & pitch</li>
+        <li>Govt. subsidy scheme integration (SIDBI, MUDRA)</li>
+        <li>Post-sanction compliance monitoring</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+        <div><div class="srv-card-name">Govt. Subsidy Scheme Consulting</div><div class="srv-card-tag">MSME · SIDBI · PLI Schemes</div></div>
+      </div>
+      <p class="srv-card-desc">The Indian government offers billions in subsidies through MSME schemes, PLI, CLCSS, TUF, PMEGP, and state-level schemes — yet most businesses miss them due to lack of awareness. We identify every scheme your business qualifies for, prepare the application, and follow through until disbursement.</p>
+      <ul class="srv-card-list">
+        <li>MSME / Udyam scheme benefits</li>
+        <li>PMEGP & MUDRA loan applications</li>
+        <li>PLI Scheme eligibility & application</li>
+        <li>Haryana state subsidy schemes</li>
+        <li>SIDBI & NABARD scheme advisory</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+  </div><!-- /tab-finance -->
+
+  <!-- TAB: GROWTH -->
+  <div class="srv-panel" id="tab-growth">
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+        <div><div class="srv-card-name">Angel Investment & Seed Funding</div><div class="srv-card-tag">Startup Capital · Investor Network</div></div>
+      </div>
+      <p class="srv-card-desc">We connect high-potential startups with our network of angel investors and HNI families. Beyond introductions, we help you build an investment-ready package: business plan, pitch deck, financial model, due diligence data room, and term sheet negotiation support.</p>
+      <ul class="srv-card-list">
+        <li>Investor-ready pitch deck review</li>
+        <li>Financial model & valuation support</li>
+        <li>Angel network introductions</li>
+        <li>SAFE / CCD term sheet review</li>
+        <li>Due diligence data room preparation</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
+        <div><div class="srv-card-name">Equity & Debt Advisory</div><div class="srv-card-tag">Series A · B · Growth Rounds</div></div>
+      </div>
+      <p class="srv-card-desc">Structuring the right mix of equity and debt is one of the most critical financial decisions a growing company makes. We advise on capital structure optimisation, pre-fundraise compliance clean-up, investor negotiations, and post-investment reporting — helping you raise capital on your terms.</p>
+      <ul class="srv-card-list">
+        <li>Capital structure optimisation</li>
+        <li>Pre-fundraise compliance audit</li>
+        <li>ESOP scheme design & valuation</li>
+        <li>FEMA compliance for foreign investment</li>
+        <li>Post-investment ROC & RBI filings</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg></div>
+        <div><div class="srv-card-name">SME IPO Advisory</div><div class="srv-card-tag">NSE Emerge · BSE SME</div></div>
+      </div>
+      <p class="srv-card-desc">An SME IPO unlocks permanent capital, brand credibility, and employee wealth creation. We guide you through the complete NSE Emerge or BSE SME listing process — from eligibility assessment to merchant banker selection, DRHP drafting, SEBI filing, and post-listing compliance management.</p>
+      <ul class="srv-card-list">
+        <li>IPO eligibility & readiness assessment</li>
+        <li>3-year audited financials as per SEBI</li>
+        <li>Merchant banker & registrar coordination</li>
+        <li>DRHP preparation support</li>
+        <li>Post-listing quarterly compliance</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg></div>
+        <div><div class="srv-card-name">NCLT / Stressed Asset Advisory</div><div class="srv-card-tag">IBC · Resolution · Recovery</div></div>
+      </div>
+      <p class="srv-card-desc">Whether you're a creditor pursuing recovery or a debtor seeking resolution, navigating NCLT under IBC requires specialised expertise. We advise on resolution plan structuring, Section 7 / 9 / 10 applications, CIRP representation, and one-time settlement (OTS) negotiations with banks.</p>
+      <ul class="srv-card-list">
+        <li>IBC Section 7, 9, 10 application support</li>
+        <li>Resolution plan financial modelling</li>
+        <li>NPA & OTS negotiation with banks</li>
+        <li>Stressed asset acquisition advisory</li>
+        <li>NCLT representation coordination</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+  </div><!-- /tab-growth -->
+
+  <!-- TAB: LICENSES -->
+  <div class="srv-panel" id="tab-licenses">
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+        <div><div class="srv-card-name">Trademark Registration</div><div class="srv-card-tag">Protect Your Brand · Class 1–45</div></div>
+      </div>
+      <p class="srv-card-desc">Your brand name, logo, and tagline are your most valuable business assets. We file trademark applications across all 45 classes, conduct comprehensive pre-filing clearance searches, and manage objections, hearings, and renewals — giving your brand the legal protection it deserves.</p>
+      <ul class="srv-card-list">
+        <li>Trademark search & availability report</li>
+        <li>Class identification & multi-class filing</li>
+        <li>Trademark objection reply & hearing</li>
+        <li>™ to ® conversion tracking</li>
+        <li>10-year renewal & watch service</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+        <div><div class="srv-card-name">Copyright Registration</div><div class="srv-card-tag">Original Works · Software · Content</div></div>
+      </div>
+      <p class="srv-card-desc">Copyright protects original literary, artistic, musical, and software works — and is often ignored until infringement occurs. We register your copyright with the Copyright Office, create proper licensing agreements, and advise on fair use, DMCA takedowns, and IP commercialisation strategy.</p>
+      <ul class="srv-card-list">
+        <li>Copyright application for all work categories</li>
+        <li>Software & app code copyright</li>
+        <li>Website content & design protection</li>
+        <li>Licensing & assignment agreements</li>
+        <li>Infringement notice drafting</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <div><div class="srv-card-name">FSSAI License & Registration</div><div class="srv-card-tag">Food Business · Mandatory Compliance</div></div>
+      </div>
+      <p class="srv-card-desc">Every food business — restaurant, cloud kitchen, packaged food brand, or food importer — must have a valid FSSAI license. We handle Basic Registration, State License, and Central License, along with annual renewals, label compliance, and FBO compliance audits for large food businesses.</p>
+      <ul class="srv-card-list">
+        <li>Basic / State / Central FSSAI license</li>
+        <li>Food product label compliance review</li>
+        <li>Annual renewal & modification</li>
+        <li>E-commerce food seller compliance</li>
+        <li>FBO audit & hygiene certification support</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
+        <div><div class="srv-card-name">Import Export Code (IEC)</div><div class="srv-card-tag">For International Trade Businesses</div></div>
+      </div>
+      <p class="srv-card-desc">IEC is the first step to taking your business global. We obtain your Importer-Exporter Code from DGFT in 2–3 business days — along with guidance on export incentives, RoDTEP, MEIS/SEIS benefits, FEMA compliance, and AD Code registration with customs.</p>
+      <ul class="srv-card-list">
+        <li>IEC code from DGFT in 2–3 days</li>
+        <li>IEC modification & update</li>
+        <li>AD Code registration support</li>
+        <li>Export incentive scheme advisory (RoDTEP)</li>
+        <li>FEMA / RBI compliance for exporters</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <div><div class="srv-card-name">Udyam / MSME Registration</div><div class="srv-card-tag">Unlock Government Benefits</div></div>
+      </div>
+      <p class="srv-card-desc">Udyam registration unlocks 20+ government benefits — priority sector lending, 1% interest subsidy, protection against delayed payments, and eligibility for government procurement tenders. We register your business on the Udyam portal and ensure you leverage every entitled benefit.</p>
+      <ul class="srv-card-list">
+        <li>Udyam portal registration & certificate</li>
+        <li>Micro / Small / Medium classification advisory</li>
+        <li>MSME loan schemes & interest subsidy</li>
+        <li>MSME Samadhaan for delayed payments</li>
+        <li>GeM portal seller registration</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+    <div class="srv-card">
+      <div class="srv-card-head">
+        <div class="srv-card-icon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div><div class="srv-card-name">ISO Certification Advisory</div><div class="srv-card-tag">ISO 9001 · 14001 · 27001</div></div>
+      </div>
+      <p class="srv-card-desc">ISO certification signals quality, process maturity, and market readiness to enterprise customers, export markets, and government tenders. We guide you through gap analysis, documentation, internal audits, and certification body selection for ISO 9001, ISO 14001, ISO 27001, and other standards.</p>
+      <ul class="srv-card-list">
+        <li>Gap analysis vs. ISO standard</li>
+        <li>SOP & quality manual documentation</li>
+        <li>Internal audit for certification readiness</li>
+        <li>Certification body coordination</li>
+        <li>Surveillance audit support (annual)</li>
+      </ul>
+      <a href="#contact" class="srv-cta">Get Started →</a>
+    </div>
+
+  </div><!-- /tab-licenses -->
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="process-section">
+  <div class="reveal" style="max-width:1100px;margin:0 auto">
+    <div class="sec-label">How We Work</div>
+    <h2 class="sec-title" style="color:var(--white)">From First Call to <em>Full Compliance</em><br>in 5 Simple Steps</h2>
+  </div>
+  <div class="process-steps reveal">
+    <div class="pstep">
+      <div class="pstep-num">1</div>
+      <div class="pstep-title">Free Consultation</div>
+      <div class="pstep-text">Call, WhatsApp, or fill the form. We understand your needs in 30 minutes — no commitment required.</div>
+    </div>
+    <div class="pstep">
+      <div class="pstep-num">2</div>
+      <div class="pstep-title">Custom Proposal</div>
+      <div class="pstep-text">We send a clear, itemised proposal with fixed pricing and a realistic timeline. No surprises.</div>
+    </div>
+    <div class="pstep">
+      <div class="pstep-num">3</div>
+      <div class="pstep-title">Document Collection</div>
+      <div class="pstep-text">We send you a precise checklist. Documents collected via WhatsApp, email, or Google Drive — 100% digital.</div>
+    </div>
+    <div class="pstep">
+      <div class="pstep-num">4</div>
+      <div class="pstep-title">Expert Execution</div>
+      <div class="pstep-text">Your assigned CA handles everything — filings, follow-ups, portal submissions — while keeping you updated.</div>
+    </div>
+    <div class="pstep">
+      <div class="pstep-num">5</div>
+      <div class="pstep-title">Delivery & Ongoing Support</div>
+      <div class="pstep-text">Certificate/report delivered. We stay on for ongoing compliance, reminders, and annual renewals.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-grid">
+    <div class="reveal">
+      <div class="sec-label">About the Firm</div>
+      <h2 class="sec-title">Gurugram's Most <em>Trusted</em><br>CA Firm Since 2010</h2>
+      <p class="about-body" style="margin-top:1.2rem">G Dinesh and Associates is a full-service chartered accountancy firm headquartered at Spaze IT Park, Sector 49, Gurugram. Founded with a commitment to making professional financial services accessible to every business — from day-one startups to listed SMEs — we've grown to serve 500+ clients across Delhi NCR over 15 years.</p>
+      <p class="about-body">What distinguishes us from large compliance portals is our deeply personal approach. Every client is assigned a qualified CA who serves as their single point of contact — someone who understands their business, anticipates their compliance needs, and is available when it matters most. We don't operate a ticket system. We build long-term relationships.</p>
+      <div class="about-list">
+        <div class="about-list-item">
+          <div class="about-list-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <div class="about-list-text">
+            <strong>Awarded Best CA Firm — Gurugram</strong>
+            <span>Recognised for professional excellence, client satisfaction, and depth of expertise</span>
+          </div>
+        </div>
+        <div class="about-list-item">
+          <div class="about-list-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+          <div class="about-list-text">
+            <strong>25+ Services Under One Roof</strong>
+            <span>Tax, compliance, registrations, loans, audit, virtual office, IP — all in one firm</span>
+          </div>
+        </div>
+        <div class="about-list-item">
+          <div class="about-list-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+          <div class="about-list-text">
+            <strong>Zero-Penalty Track Record</strong>
+            <span>15+ years with no client penalties due to our oversight — a benchmark we're proud of</span>
+          </div>
+        </div>
+        <div class="about-list-item">
+          <div class="about-list-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+          <div class="about-list-text">
+            <strong>Serving Delhi NCR & Beyond</strong>
+            <span>Clients in Gurgaon, Noida, Delhi, and NRIs served fully online across India</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="about-dark-card">
+        <div class="adc-award">★ Best CA Firm · Gurugram · Award 2024</div>
+        <div class="adc-title">G Dinesh<br>& Associates</div>
+        <div class="adc-body">Qualified chartered accountants with deep expertise across Indian tax law, MCA regulations, FEMA, banking, and capital markets. Our multidisciplinary team covers every financial need of a modern business.</div>
+        <div class="adc-stats">
+          <div class="adc-stat"><div class="adc-stat-num">500+</div><div class="adc-stat-label">Happy Clients</div></div>
+          <div class="adc-stat"><div class="adc-stat-num">15+</div><div class="adc-stat-label">Years Experience</div></div>
+          <div class="adc-stat"><div class="adc-stat-num">25+</div><div class="adc-stat-label">Services</div></div>
+          <div class="adc-stat"><div class="adc-stat-num">₹50Cr+</div><div class="adc-stat-label">Loans Facilitated</div></div>
+        </div>
+        <div class="adc-location">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Unit 219, 2nd Floor, Tower B4, Spaze IT Park, Sector 49, Gurugram, Haryana 122018
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VS COMPETITORS -->
+<section class="edge-section">
+  <div class="reveal" style="max-width:900px;margin:0 auto">
+    <div class="sec-label">The G Dinesh Advantage</div>
+    <h2 class="sec-title">Why We Beat <em>Every Alternative</em></h2>
+    <p style="font-size:14px;color:var(--ink-soft);margin-top:.8rem;line-height:1.8">Online portals offer speed but sacrifice personal service. Freelance CAs offer low cost but limited capability. We give you the best of both — personal expertise with full-service breadth.</p>
+  </div>
+  <div class="edge-table reveal">
+    <div class="edge-row header">
+      <div class="ecol">Feature</div>
+      <div class="ecol us">G Dinesh & Associates</div>
+      <div class="ecol">Online Portals (IndiaFilings, Vakilsearch)</div>
+      <div class="ecol">Freelance CA</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">Dedicated CA assigned</div>
+      <div class="ecol us"><span class="tick">✓</span> Always</div>
+      <div class="ecol"><span class="cross">✗</span> Ticket system</div>
+      <div class="ecol"><span class="tick">✓</span> Yes</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">25+ services under one roof</div>
+      <div class="ecol us"><span class="tick">✓</span> Yes</div>
+      <div class="ecol"><span class="tick">✓</span> Some</div>
+      <div class="ecol"><span class="cross">✗</span> Limited</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">Fixed transparent pricing</div>
+      <div class="ecol us"><span class="tick">✓</span> Always</div>
+      <div class="ecol"><span class="cross">✗</span> Hidden upsells</div>
+      <div class="ecol"><span class="tick">✓</span> Usually</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">Zero penalty guarantee</div>
+      <div class="ecol us"><span class="tick">✓</span> Yes</div>
+      <div class="ecol"><span class="cross">✗</span> No</div>
+      <div class="ecol"><span class="cross">✗</span> Rarely</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">Virtual Office service</div>
+      <div class="ecol us"><span class="tick">✓</span> In-house</div>
+      <div class="ecol"><span class="cross">✗</span> Not offered</div>
+      <div class="ecol"><span class="cross">✗</span> Not offered</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">Business loan facilitation</div>
+      <div class="ecol us"><span class="tick">✓</span> ₹50Cr+ done</div>
+      <div class="ecol"><span class="cross">✗</span> Not offered</div>
+      <div class="ecol"><span class="cross">✗</span> Rarely</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">SME IPO advisory</div>
+      <div class="ecol us"><span class="tick">✓</span> Full support</div>
+      <div class="ecol"><span class="cross">✗</span> Not offered</div>
+      <div class="ecol"><span class="cross">✗</span> Not offered</div>
+    </div>
+    <div class="edge-row">
+      <div class="ecol feature">24-hr response SLA</div>
+      <div class="ecol us"><span class="tick">✓</span> Guaranteed</div>
+      <div class="ecol"><span class="cross">✗</span> No SLA</div>
+      <div class="ecol">⚠ Variable</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="test-header reveal">
+    <div class="sec-label">Client Testimonials</div>
+    <h2 class="sec-title">500+ Businesses Trust Us.<br>Here's What <em>They Say.</em></h2>
+  </div>
+  <div class="test-grid reveal">
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">"G Dinesh & Associates handled our company incorporation, GST registration, and first year's compliance seamlessly. What impressed us most was how proactively they flagged issues before they became problems. Truly a long-term partner, not just a CA firm."</p>
+      <div class="tcard-author">
+        <div class="tcard-avatar">SS</div>
+        <div><div class="tcard-name">Shireen Sharma</div><div class="tcard-role">Founder, E-Commerce Brand</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">"We needed a ₹3Cr working capital limit urgently. The team prepared our CMA data, financials, and bank presentation in under a week. Loan got sanctioned in 3 weeks. Their banking relationships and preparation quality are unmatched."</p>
+      <div class="tcard-author">
+        <div class="tcard-avatar">MN</div>
+        <div><div class="tcard-name">Manish Narang</div><div class="tcard-role">Director, Manufacturing SME</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">"I was running my business with a basic address — until a GST notice arrived. G Dinesh set up a virtual office at Sector 49 in 2 days, got my GST transferred, and resolved the notice. Now everything is in order and I sleep well at night."</p>
+      <div class="tcard-author">
+        <div class="tcard-avatar">HJ</div>
+        <div><div class="tcard-name">Himanshu Jangra</div><div class="tcard-role">Freelance Consultant, Noida</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">"Our trademark objection had been pending for 8 months with another firm. G Dinesh's team drafted a sharp reply, handled the hearing, and got our mark accepted in 6 weeks. Their IP work is as strong as their tax expertise."</p>
+      <div class="tcard-author">
+        <div class="tcard-avatar">RP</div>
+        <div><div class="tcard-name">Riya Prasad</div><div class="tcard-role">CEO, FMCG Startup</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">"I'm an NRI running a business in India. Finding a CA I could trust remotely was hard — until I found G Dinesh. They handle my GST, ITR, and company compliance entirely online. Communication is prompt, work is accurate, and pricing is very fair."</p>
+      <div class="tcard-author">
+        <div class="tcard-avatar">AK</div>
+        <div><div class="tcard-name">Arvind Khanna</div><div class="tcard-role">NRI Business Owner, Dubai</div></div>
+      </div>
+    </div>
+    <div class="tcard">
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">"G Dinesh helped us get our FSSAI license for our cloud kitchen in just 4 days. They also guided us on food labeling compliance that saved us from a major legal issue down the line. The breadth of their knowledge across regulatory areas is genuinely impressive."</p>
+      <div class="tcard-author">
+        <div class="tcard-avatar">NS</div>
+        <div><div class="tcard-name">Nidhi Sharma</div><div class="tcard-role">Co-Founder, Cloud Kitchen Chain</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="faq-wrap">
+    <div class="reveal">
+      <div class="sec-label">Common Questions</div>
+      <h2 class="sec-title">Questions We<br>Get <em>Every Day</em></h2>
+      <p style="font-size:14px;color:var(--ink-soft);margin-top:1rem;line-height:1.8">Still not sure? Our team answers every query within 24 hours. Reach out and let's talk.</p>
+      <a href="#contact" class="btn-gold" style="margin-top:1.8rem;display:inline-block">Ask Us Directly</a>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item open">
+        <div class="faq-q" onclick="toggleFaq(this)">How quickly can you register my company?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Private Limited Company registration typically takes 7–10 business days after all documents are submitted, subject to MCA portal processing. GST Registration is faster — usually 24–48 hours. LLP registration takes 8–12 days. We'll give you a precise timeline after reviewing your documents.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I use a Virtual Office address for GST registration?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Yes — absolutely. Our virtual office at Sector 49, Gurugram is specifically set up for this purpose. We provide all documents required by the GST department: NOC from the property owner, registered rent agreement, and utility bills. Our address has been successfully used for 100+ GST registrations without a single rejection.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What documents do I need to register a Private Limited Company?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">For each director/shareholder: PAN card, Aadhaar card, passport-size photo, email ID, mobile number, and address proof (bank statement or utility bill). For the registered office: NOC from owner, rent agreement, and utility bill. If using our virtual office, we provide the last three — so you only need personal KYC documents.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer services to NRIs and foreign companies?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Yes. We regularly serve NRIs with Indian tax (ITR, TDS on property sales), NRE/NRO account advisory, and business setup in India. For foreign companies looking to enter India (subsidiary, branch office, or liaison office), we provide end-to-end RBI / MCA / FEMA compliance, DPIIT registration, and tax structuring.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How are your fees structured? Any hidden charges?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">All fees are quoted upfront in writing before we start any work. What we quote includes government fees (where applicable) and our professional charges — there are no hidden additions. For ongoing services like monthly GST filing or bookkeeping, we offer annual packages with locked-in pricing. No surprises.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can you help with GST notices and income tax scrutiny?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Yes — notice handling is one of our strengths. Whether it's a GST show cause notice, demand order, income tax scrutiny (Section 143(3)), or CBIC inspection, we prepare a thorough, legally sound response backed by documentation. We handle the entire process — from acknowledgment to final hearing — without you needing to appear in person.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What's included in your Virtual CFO service?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        <div class="faq-a">Our Virtual CFO service includes: monthly management accounts and MIS dashboards, cash flow forecasting, board-level financial presentations, fundraising financial models, cost structure analysis, working capital management advice, and a dedicated senior CA available for strategic consultations. Priced as a monthly retainer starting at ₹15,000/month.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-grid">
+    <div class="reveal">
+      <div class="sec-label">Contact Us</div>
+      <h2 class="sec-title">Let's Build Your<br>Financial <em>Success</em> Together</h2>
+      <p class="cinfo-body" style="margin-top:1rem">Free 30-minute consultation — no commitment, no sales pressure. Just honest advice from a qualified CA who understands your business.</p>
+      <div class="cdetails">
+        <div class="cdetail">
+          <div class="cdetail-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.69 13a19.79 19.79 0 01-3.07-8.67A2 2 0 013.6 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 9.6a16 16 0 006.29 6.29l.96-.9a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><strong>Phone / WhatsApp</strong><a href="tel:+919467624506">+91 94676 24506</a></div>
+        </div>
+        <div class="cdetail">
+          <div class="cdetail-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><strong>Email</strong><a href="mailto:dinesh@dgassociatesindia.com">dinesh@dgassociatesindia.com</a></div>
+        </div>
+        <div class="cdetail">
+          <div class="cdetail-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><strong>Office Address</strong><span>Unit 219, 2nd Floor, Tower B4,<br>Spaze IT Park, Sector 49, Gurugram 122018</span></div>
+        </div>
+        <div class="cdetail">
+          <div class="cdetail-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+          <div><strong>Working Hours</strong><span>Monday – Saturday: 9:00 AM – 7:00 PM<br>Urgent queries handled on WhatsApp</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="cform reveal">
+      <div class="cform-title">Request a Free Consultation</div>
+      <div class="frow">
+        <div class="fgrp"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+        <div class="fgrp"><label>Mobile Number</label><input type="tel" placeholder="+91 98765 43210"></div>
+      </div>
+      <div class="fgrp"><label>Email Address</label><input type="email" placeholder="you@company.com"></div>
+      <div class="fgrp">
+        <label>Service Interested In</label>
+        <select>
+          <option value="">Select a service...</option>
+          <optgroup label="Business Registration">
+            <option>GST Registration</option>
+            <option>Private Limited Company Registration</option>
+            <option>LLP Registration</option>
+            <option>Virtual Office — Gurugram</option>
+            <option>OPC / Sole Proprietorship</option>
+          </optgroup>
+          <optgroup label="Tax & Compliance">
+            <option>Income Tax Filing (ITR)</option>
+            <option>GST Return Filing</option>
+            <option>TDS / TCS Compliance</option>
+            <option>Tax Planning & Optimisation</option>
+            <option>ROC / MCA Compliance</option>
+          </optgroup>
+          <optgroup label="Audit & Accounting">
+            <option>Tax Audit (Sec. 44AB)</option>
+            <option>Statutory Audit</option>
+            <option>Bookkeeping & Accounting</option>
+            <option>Virtual CFO Service</option>
+          </optgroup>
+          <optgroup label="Loans & Finance">
+            <option>Working Capital / OD / CC</option>
+            <option>Home Loan</option>
+            <option>Loan Against Property</option>
+            <option>Project Funding</option>
+            <option>Govt. Subsidy Advisory</option>
+          </optgroup>
+          <optgroup label="Licenses & IP">
+            <option>Trademark Registration</option>
+            <option>FSSAI License</option>
+            <option>IEC Registration</option>
+            <option>Udyam / MSME Registration</option>
+          </optgroup>
+          <option>Other / Not Sure</option>
+        </select>
+      </div>
+      <div class="fgrp"><label>Tell Us About Your Business</label><textarea placeholder="Brief description of your business, current stage, and what you need help with..."></textarea></div>
+      <button class="fsub" onclick="handleSubmit()">Send Free Consultation Request →</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="fbrand">
+      <span class="firm">G Dinesh & Associates</span>
+      <span class="sub">Chartered Accountants · Gurugram</span>
+      <p>Gurugram's most trusted CA firm — delivering expert tax, compliance, registration, and financial advisory services to 500+ clients since 2010.</p>
+      <div class="footer-badges">
+        <span class="fbadge">★ Best CA Firm — Gurugram</span>
+        <span class="fbadge">ISO Compliant</span>
+        <span class="fbadge">ICAI Registered</span>
+      </div>
+    </div>
+    <div class="fcol">
+      <h4>Registration</h4>
+      <ul>
+        <li><a href="#services">GST Registration</a></li>
+        <li><a href="#services">Pvt. Ltd. Company</a></li>
+        <li><a href="#services">LLP Registration</a></li>
+        <li><a href="#services">Virtual Office</a></li>
+        <li><a href="#services">OPC Registration</a></li>
+        <li><a href="#services">Udyam / MSME</a></li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <h4>Tax & Audit</h4>
+      <ul>
+        <li><a href="#services">Income Tax Filing</a></li>
+        <li><a href="#services">GST Returns</a></li>
+        <li><a href="#services">Tax Audit</a></li>
+        <li><a href="#services">TDS Compliance</a></li>
+        <li><a href="#services">Bookkeeping</a></li>
+        <li><a href="#services">Virtual CFO</a></li>
+      </ul>
+    </div>
+    <div class="fcol">
+      <h4>Get in Touch</h4>
+      <ul>
+        <li><a href="tel:+919467624506">+91 94676 24506</a></li>
+        <li><a href="mailto:dinesh@dgassociatesindia.com">dinesh@dgassociatesindia.com</a></li>
+        <li><a href="#">Sector 49, Gurugram</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Free Consultation</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 G Dinesh and Associates. All rights reserved.</p>
+    <span>Best Chartered Accountants · Gurugram · Delhi NCR</span>
+  </div>
+</footer>
+
+<script>
+// Nav scroll
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 30));
+
+// Mobile menu
+function toggleMob() {
+  document.getElementById('mobNav').classList.toggle('open');
+}
+
+// Scroll reveal
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 60);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+// Service tabs
+function switchTab(id) {
+  document.querySelectorAll('.srv-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.srv-panel').forEach(p => p.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('tab-' + id).classList.add('active');
+}
+
+// FAQ accordion
+function toggleFaq(el) {
+  const item = el.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// Form submit
+function handleSubmit() {
+  const btn = document.querySelector('.fsub');
+  btn.textContent = '✓ Request Sent — We\'ll Call You Within 24 Hours';
+  btn.style.background = 'var(--green)';
+  btn.disabled = true;
+}
+</script>
+</body>
+</html>
